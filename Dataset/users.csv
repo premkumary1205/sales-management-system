@@ -1,0 +1,10 @@
+user_id,username,password,branch_id,role,email
+1,superadmin,admin123,,Super Admin,superadmin@company.com
+2,Arunkumar,adminone,1,Admin,chennai@company.com
+3,Ravishankar,admintwo,2,Admin,bangalore@company.com
+4,SureshReddy,adminthree,3,Admin,hyderabad@company.com
+5,NehaSharma,adminfour,4,Admin,delhi@company.com
+6,RahulMehta,adminfive,5,Admin,mumbai@company.com
+7,AmitPatil,adminsix,6,Admin,pune@company.com
+8,SubhamGhosh,adminseven,7,Admin,kolkata@company.com
+9,Rajpatel,admineight,8,Admin,ahmedabad@company.com
